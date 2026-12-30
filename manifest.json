@@ -146,8 +146,8 @@
       "sha256": "294ec17d609b9f34a16012d0dc308d22578e3aa677ee198a1dac629ff94a53db"
     },
     "log.md": {
-      "bytes": 5021,
-      "sha256": "5f9aa4bb8a2dc280292526c03a262e630d22d53b232795ee1c7f1e3fe31eb1fd"
+      "bytes": 5493,
+      "sha256": "c07dacae6b4f8b1beacb16b2b63d7dc578d0f23dff2337dafb4347d3dca97549"
     },
     "proof.md": {
       "bytes": 25948,
@@ -190,8 +190,8 @@
       "sha256": "529e89f12753a911d059895f9b6d814ebc2457d275492d76fd7ff011b97c9855"
     },
     "scripts/verify_npa_cert.py": {
-      "bytes": 7001,
-      "sha256": "a4184d10d28d84bc5645a41ca899edb6434f2d8a633964e7d217559356bbcfb4"
+      "bytes": 6912,
+      "sha256": "c28796f449b617a32812c97b69d542b6288f03767ed605f97f18200d96cc0653"
     },
     "scripts/verify_upper_2x2.py": {
       "bytes": 9971,
@@ -206,12 +206,12 @@
       "sha256": "e387bf438f0fb229c8b523d11cf2658bae97c61cf90a59a6f4c8ffa994b57853"
     },
     "tests/tamper_tests.py": {
-      "bytes": 14904,
-      "sha256": "71f53c94978eedb5e861fdb80847ad59d05def70c64857ee1c8a64fefba2581b"
+      "bytes": 14911,
+      "sha256": "e28fb6bd2fd4c5bfcabad4d63b408950bc4a3bf641f0717101a7e71e3614162f"
     },
     "trace/events.jsonl": {
-      "bytes": 4493,
-      "sha256": "a675e289618e0e1e331e7d4d8186b669a2ba7411972a2213d31c0bf3a2b4e7e1"
+      "bytes": 4958,
+      "sha256": "15da0cc039ee0683959b7fc62f83a2d9cef743905106a9471d0ec356603d7e6c"
     },
     "verify.sh": {
       "bytes": 1111,

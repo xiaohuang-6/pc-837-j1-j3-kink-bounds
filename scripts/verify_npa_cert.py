@@ -59,6 +59,10 @@ def verify_npa_cert(cert, cached_gram=None):
         raise ValueError("Invalid denom")
     t_frac = Fraction(cert["t_num"], cert["t_den"])
     c_claim = Fraction(cert["bound_num"], cert["bound_den"])  # e(t) > c_claim (negative number)
+    D2 = denom * denom
+    t_num, t_den = t_frac.numerator, t_frac.denominator
+    if (3 * D2 * t_den) % 2 != 0 or (3 * D2 * t_num) % 2 != 0:
+        raise ValueError("denom^2 not divisible by 2")
 
     groups = get_groups(sc_d, sc_dd_q, vec_spec)
     factors_meta = cert["factors"]
@@ -66,8 +70,6 @@ def verify_npa_cert(cert, cached_gram=None):
         raise ValueError(f"Group count mismatch: {len(factors_meta)} != {len(groups)}")
 
     # Accumulate exact integer coefficients in units of denom^2 * t_den (so EVERYTHING is exact Python int!)
-    D2 = denom * denom
-    t_num, t_den = t_frac.numerator, t_frac.denominator
     scale = D2 * t_den
 
     # Compute exact Gram entries X_g = F_g F_g^T (integer!) and sum over moments
@@ -114,9 +116,6 @@ def verify_npa_cert(cert, cached_gram=None):
     # Check: canon_pairing([((0,0),(j,0))]) == (((0,0),(j,0)),)
     k_m1 = (0, nb.canon_pairing((((0, 0), (1, 0)),)))
     k_m2 = (0, nb.canon_pairing((((0, 0), (2, 0)),)))
-    # (3/2) * scale = 3 * D2 * t_den // 2 (require D2 even, guaranteed for denom=10^12!)
-    if (3 * D2 * t_den) % 2 != 0 or (3 * D2 * t_num) % 2 != 0:
-        raise ValueError("denom^2 not divisible by 2")
     sub_m1 = (3 * D2 * t_den) // 2
     sub_m2 = (3 * D2 * t_num) // 2
     mom_acc[k_m1] = mom_acc.get(k_m1, 0) - sub_m1

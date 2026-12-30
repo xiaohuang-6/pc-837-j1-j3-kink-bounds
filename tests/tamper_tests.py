@@ -222,7 +222,7 @@ def main():
         return lambda: vu2.verify_2x2_cert(c)
     results.append(expect_reject(mk_u2(lambda c: c.update(w=[0.0] * 16)), "C01_u2_zero_w"))
     results.append(expect_reject(mk_u2(lambda c: c["w"].pop()), "C02_u2_short_w"))
-    results.append(expect_reject(mk_u2(lambda c: c.update(U_re=[[x * 1.1 for x in r] for r in c["U_re"]])), "C03_u2_non_unitary_U"))
+    results.append(expect_reject(mk_u2(lambda c: c.update(U_re=[[float(x) * 1.1 for x in r] for r in c["U_re"]])), "C03_u2_non_unitary_U"))
     results.append(expect_reject(mk_u2(lambda c: c.update(claimed_A_upper=str(float(c["claimed_A_upper"]) - 0.01))), "C04_u2_A_too_tight"))
     results.append(expect_reject(mk_u2(lambda c: c.update(claimed_B_upper=str(float(c["claimed_B_upper"]) - 0.01))), "C05_u2_B_too_tight"))
     results.append(expect_reject(mk_u2(lambda c: c.update(claimed_e_upper=str(float(c["claimed_e_upper"]) - 0.01))), "C06_u2_e_too_tight"))

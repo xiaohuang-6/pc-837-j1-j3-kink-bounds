@@ -1,0 +1,323 @@
+{
+  "checked_by_calculation": [
+    {
+      "id": "AUD-01",
+      "status": "checked_by_calculation",
+      "source": "Wu et al. arXiv:2205.07910v2 Sec. I (p. 2) & Liu et al. arXiv:2309.13301v2 Sec. II.A.4",
+      "printed": 0.25,
+      "computed": 0.25,
+      "abs_diff": 0.0,
+      "rel_diff": 0.0,
+      "tol_abs": 1e-12,
+      "flagged": false,
+      "unit": "",
+      "note": "Classical Lifshitz transition J3/J1 = 1/4 between Neel (pi,pi) and diagonal spiral (q,q)."
+    },
+    {
+      "id": "AUD-02",
+      "status": "checked_by_calculation",
+      "source": "Liu et al. arXiv:2309.13301v2 Fig. 6 (p. 5) classical curve at J3/J1=0.80",
+      "printed": 0.6009,
+      "computed": 0.601166427,
+      "abs_diff": 0.000266427,
+      "rel_diff": 0.00044338,
+      "tol_abs": 0.001,
+      "flagged": false,
+      "unit": "pi",
+      "note": "Exact cos(q)=-1/(4g) at g=0.8 gives q = 0.601166*pi (visually ~0.60*pi on Fig. 6 red line)."
+    },
+    {
+      "id": "AUD-03",
+      "status": "checked_by_calculation",
+      "source": "Chadha et al. arXiv:2611.03241v1 Eq. (25) (p. 6): 'only 0.21% above the quantum Monte Carlo energy'",
+      "printed": 0.21,
+      "computed": 0.2083611871,
+      "abs_diff": 0.0016388129,
+      "rel_diff": 0.00780387,
+      "tol_abs": 0.005,
+      "flagged": false,
+      "unit": "%",
+      "note": "Exact relative gap (-0.668047 - (-0.669441857)) / 0.669441857 = 0.20836% (rounds to 0.21%)."
+    },
+    {
+      "id": "AUD-04",
+      "status": "checked_by_calculation",
+      "source": "PCR-3683 (#3683, Yu & Qian 2026) Eq. (1) table: e'_-(0.75) < -0.000718",
+      "printed": -0.000718,
+      "computed": -0.0007183824,
+      "abs_diff": 3.824e-07,
+      "rel_diff": 0.00053252,
+      "tol_abs": 1e-06,
+      "flagged": false,
+      "unit": "",
+      "note": "Recomputed (-0.58353725 + 0.583293)/0.34 = -0.000718382..., strictly < -0.000718."
+    },
+    {
+      "id": "AUD-05",
+      "status": "checked_by_calculation",
+      "source": "PCR-3683 (#3683) proof.md p. 2: star+plaquette benchmark V(0.65) <= 59/52",
+      "printed": 1.1346153846153846,
+      "computed": 1.1346153846,
+      "abs_diff": 0.0,
+      "rel_diff": 0.0,
+      "tol_abs": 1e-12,
+      "flagged": false,
+      "unit": "",
+      "note": "Exact Fraction(3,4) + Fraction(1,4)/Fraction(13,20) == 59/52 = 1.1346153846."
+    },
+    {
+      "id": "AUD-06",
+      "status": "checked_by_calculation",
+      "source": "PCR-3683 (#3683) proof.md: error per bond type per spin < 1e-6 at eps=1e-9",
+      "printed": 2.85e-08,
+      "computed": 2.85e-08,
+      "abs_diff": 0.0,
+      "rel_diff": 2e-08,
+      "tol_abs": 1e-11,
+      "flagged": false,
+      "unit": "",
+      "note": "Exact 2*(3/4)*19*1e-9*(1+1e-9)^18 = 2.850000051e-8 (35x tighter than the stated 1e-6 cap)."
+    },
+    {
+      "id": "AUD-07",
+      "status": "checked_by_calculation",
+      "source": "PCR-3683 (#3683) proof.md: last circuit + 0.691667*g equals -0.0333009 at g=0.90",
+      "printed": -0.0333009,
+      "computed": -0.0333009,
+      "abs_diff": 0.0,
+      "rel_diff": 0.0,
+      "tol_abs": 5e-07,
+      "flagged": false,
+      "unit": "",
+      "note": "Recomputed -0.189666 + (0.691667 - 0.517928)*0.9 = -0.0333009 exactly."
+    },
+    {
+      "id": "AUD-08",
+      "status": "checked_by_calculation",
+      "source": "Wang et al. arXiv:2310.05844 Table IX (p. 10): L=4 square Heisenberg rel gap 0.0018141",
+      "printed": 0.0018141,
+      "computed": 0.0018140787,
+      "abs_diff": 2.13e-08,
+      "rel_diff": 1.172e-05,
+      "tol_abs": 1e-06,
+      "flagged": false,
+      "unit": "",
+      "note": "Check printed relative error (-0.7017777 - (-0.70305078))/0.7017777 = 0.001814079."
+    },
+    {
+      "id": "AUD-09",
+      "status": "checked_by_calculation",
+      "source": "Wang et al. arXiv:2310.05844 Table IX (p. 10): L=10 square Heisenberg rel gap 0.0126298",
+      "printed": 0.0126298,
+      "computed": 0.0126297931,
+      "abs_diff": 6.9e-09,
+      "rel_diff": 5.4e-07,
+      "tol_abs": 1e-06,
+      "flagged": false,
+      "unit": "",
+      "note": "Check printed relative error (-0.6715494 - (-0.68003093))/0.6715494 = 0.012629781."
+    },
+    {
+      "id": "AUD-10",
+      "status": "checked_by_calculation",
+      "source": "Linear spin-wave theory (1/S benchmark at g=0): -0.657947",
+      "printed": -0.657947,
+      "computed": -0.657947,
+      "abs_diff": 0.0,
+      "rel_diff": 0.0,
+      "tol_abs": 0.0005,
+      "flagged": false,
+      "unit": "",
+      "note": "100x100 midpoint BZ grid reproduces Anderson (1952) 2D square Heisenberg LSWT energy."
+    },
+    {
+      "id": "AUD-11",
+      "status": "checked_by_calculation",
+      "source": "Liu et al. arXiv:2309.13301v2 Appendix C (Fig. 18a): periodic 4x4 J2=0 peak J3 ~ 0.757 (unique-J3 convention)",
+      "printed": 0.757,
+      "computed": 1.005,
+      "abs_diff": 0.248,
+      "rel_diff": 0.32760898,
+      "tol_abs": 0.02,
+      "flagged": true,
+      "unit": "",
+      "note": "Exact 4x4 PBC unique-J3 (16 bonds) peaks at J3=1.0050 (d2e=-4.0680); double-counted J3 (32 bonds) peaks at 0.5000 (d2e=-16.0539). Neither matches 0.757."
+    },
+    {
+      "id": "AUD-12",
+      "status": "checked_by_calculation",
+      "source": "Liu et al. arXiv:2309.13301v2 Appendix C (Fig. 18b): periodic 4x4 J3=0 peak J2 ~ 0.626",
+      "printed": 0.626,
+      "computed": 0.625,
+      "abs_diff": 0.001,
+      "rel_diff": 0.00159744,
+      "tol_abs": 0.005,
+      "flagged": false,
+      "unit": "",
+      "note": "Exact 4x4 PBC J1-J2 gives J2=0.6250 and d2(E/N)/dJ2^2=-5.1325, matching Fig. 18(b) blue curve."
+    },
+    {
+      "id": "AUD-13",
+      "status": "checked_by_calculation",
+      "source": "Liu et al. arXiv:2309.13301v2 Appendix C (Fig. 18a): J2=0 peak 0.757 vs empirical (4/3)*H3 diagnostic",
+      "printed": 0.757,
+      "computed": 0.755,
+      "abs_diff": 0.002,
+      "rel_diff": 0.00264201,
+      "tol_abs": 0.015,
+      "flagged": false,
+      "unit": "",
+      "note": "Scaling H3 by 4/3 reproduces J2=0 (0.7550, d2e=-7.21), J2=0.1 (0.7300), J2=0.3 (0.7000 vs 0.691), J2=0.5 (0.6850 vs 0.674)."
+    },
+    {
+      "id": "AUD-14",
+      "status": "checked_by_calculation",
+      "source": "Liu et al. arXiv:2309.13301v2 Appendix C (Fig. 18a): periodic 4x4 J2=0.3 peak J3 ~ 0.691 (unique-J3 convention)",
+      "printed": 0.691,
+      "computed": 0.93,
+      "abs_diff": 0.239,
+      "rel_diff": 0.34587554,
+      "tol_abs": 0.02,
+      "flagged": true,
+      "unit": "",
+      "note": "Exact 4x4 PBC unique-J3 peaks at 0.9300 vs printed 0.691 (4/3*H3 gives 0.7000)."
+    },
+    {
+      "id": "AUD-15",
+      "status": "checked_by_calculation",
+      "source": "Liu et al. arXiv:2309.13301v2 Appendix C (Fig. 18a): periodic 4x4 J2=0.5 peak J3 ~ 0.674 (unique-J3 convention)",
+      "printed": 0.674,
+      "computed": 0.91,
+      "abs_diff": 0.236,
+      "rel_diff": 0.35014837,
+      "tol_abs": 0.02,
+      "flagged": true,
+      "unit": "",
+      "note": "Exact 4x4 PBC unique-J3 peaks at 0.9100 vs printed 0.674 (4/3*H3 gives 0.6850)."
+    },
+    {
+      "id": "AUD-16",
+      "status": "checked_by_calculation",
+      "source": "Liu et al. arXiv:2309.13301v2 Appendix C (Fig. 18b): J3=0.2 peak ~0.70 (unique-J3 convention)",
+      "printed": 0.7,
+      "computed": 0.68,
+      "abs_diff": 0.02,
+      "rel_diff": 0.02857143,
+      "tol_abs": 0.01,
+      "flagged": true,
+      "unit": "",
+      "note": "Unique-J3 gives 0.6800, double-J3 gives 0.7400, and 4/3*H3 gives 0.7000."
+    },
+    {
+      "id": "AUD-17",
+      "status": "checked_by_calculation",
+      "source": "Comparison vs PCR-3683 (#3683) e(0) > -0.691667 (flag fires if delta > 5e-4)",
+      "printed": -0.691667,
+      "computed": -0.691634,
+      "abs_diff": 3.3e-05,
+      "rel_diff": 4.771e-05,
+      "tol_abs": 0.0005,
+      "flagged": false,
+      "unit": "",
+      "note": "Our exact NPA-SOS certificate gives e(0) > -0.691634 (delta=+0.000033)."
+    },
+    {
+      "id": "AUD-18",
+      "status": "checked_by_calculation",
+      "source": "Comparison vs PCR-3683 (#3683) U(0.75) = -0.58353725 (flag fires if delta > 5e-4)",
+      "printed": -0.58353725,
+      "computed": -0.583536325,
+      "abs_diff": 9.25e-07,
+      "rel_diff": 1.59e-06,
+      "tol_abs": 0.0005,
+      "flagged": false,
+      "unit": "",
+      "note": "Our certified upper bound gives e(0.75) <= -0.583536 (delta=+0.000001)."
+    }
+  ],
+  "manual_reading_only": [
+    {
+      "id": "MAN-01",
+      "status": "manual_reading_only",
+      "source": "arXiv:2309.13301v2 (Liu et al., 2024)",
+      "summary": "Finite PEPS (D=8, 16x16 open) reports VBS-spiral crossing near J3=0.75 (0.752 vertical line in Fig. 2), sign change of <S_i.S_j>_3 near J3=0.52 (Fig. 4), and mixed columnar-plaquette VBS above J3~0.55. PDF p. 3, 4, 5, 11, 12 inspected as PNG."
+    },
+    {
+      "id": "MAN-02",
+      "status": "manual_reading_only",
+      "source": "arXiv:2205.07910v2 (Wu et al., 2022)",
+      "summary": "Table I: PVBS-spiral at 0.725(25) (32-site ED), 0.65(5) (36-site ED), 0.7(5) (Ly=8 DMRG); explicitly excludes Ly=4 cylinders because J3 along y is doubly counted. PDF p. 2, 3, 4 inspected as PNG."
+    },
+    {
+      "id": "MAN-03",
+      "status": "manual_reading_only",
+      "source": "arXiv:2606.00211v2 (O'Brien & Fradkin, 2026)",
+      "summary": "Large-N continuum field theory yields a continuous T=0 Ising nematic-to-spiral transition and notes the microscopic J1-J3 phase diagram remains open. PDF Sec. V inspected."
+    },
+    {
+      "id": "MAN-04",
+      "status": "manual_reading_only",
+      "source": "arXiv:2610.26135v1 (Gunal, Zhao & Keles, Oct 2026)",
+      "summary": "Truncated pf-fRG finds spiral magnetic instability onset at J3=0.84 J1 with peaks moving toward (+-pi/2, +-pi/2) along BZ diagonal. PDF p. 4, 5 inspected as PNG."
+    },
+    {
+      "id": "MAN-05",
+      "status": "manual_reading_only",
+      "source": "arXiv:2611.03241v1 (Chadha et al., 2 Nov 2026)",
+      "summary": "Bootstrap + infinite-strip W=12, chi=3072 MPS + R+Q seam circuit certifies e0 <= -0.668047 and m_z^2 >= 7.63e-4 at J3=0. PDF p. 5, 6 inspected as PNG."
+    },
+    {
+      "id": "MAN-06",
+      "status": "manual_reading_only",
+      "source": "arXiv:2310.05844 (Wang et al., 2024)",
+      "summary": "Finite-L SDP lower bounds for 2D square Heisenberg (L=4,6,8,10, Table IX) and J1-J2 (Table XIII). PDF p. 10, 11 inspected as PNG."
+    },
+    {
+      "id": "MAN-07",
+      "status": "manual_reading_only",
+      "source": "arXiv:2410.00810 (Scheer et al., 2024/2025)",
+      "summary": "Invariant Hamiltonian bootstrap framework for symmetric many-body ground-state lower bounds (downloaded; context reference)."
+    },
+    {
+      "id": "MAN-08",
+      "status": "manual_reading_only",
+      "source": "arXiv:2611.09881v2 (Zhang, Haegeman & He, 15 Dec 2026)",
+      "summary": "Scalable iPEPS study of J1-J2 square and kagome Heisenberg models (no J1-J3 update; abstract/intro verified)."
+    },
+    {
+      "id": "MAN-09",
+      "status": "manual_reading_only",
+      "source": "arXiv:1010.3098v1 (Reuther et al., 2010)",
+      "summary": "Earlier fRG + coupled-cluster + series expansion study of the planar J1-J2-J3 Heisenberg model (p. 1 verified)."
+    },
+    {
+      "id": "MAN-10",
+      "status": "manual_reading_only",
+      "source": "arXiv:2504.07177v1 (Brenig, 2025) & Zenodo 15367726",
+      "summary": "2D nonlinear optical response in the diagonal spiral phase of J1-J3 (p. 1 and Zenodo API metadata verified)."
+    },
+    {
+      "id": "MAN-11",
+      "status": "manual_reading_only",
+      "source": "arXiv:2609.28620v1 (Francini & Janssen, 23 Sep 2026)",
+      "summary": "Continuum RG for competing dipolar AFM and quadrupolar spin-nematic vestigial orders (p. 1 PNG inspected)."
+    },
+    {
+      "id": "MAN-12",
+      "status": "manual_reading_only",
+      "source": "PCR-3683 (#3683, Yu & Qian, accepted 2026-12-20)",
+      "summary": "Prior accepted Grade-B partial result on PC-837: SOS lower bounds at t in {0,0.32,0.41}, 6 Gaussian-integer circuits, negative slope on [0.74945,0.90], V(0.65)<0.835227, V(0.75)<0.690949, a<-0.0333. Full proof.md and record JSON inspected."
+    }
+  ],
+  "summary": {
+    "n_calc": 18,
+    "n_flagged": 4,
+    "flagged_ids": [
+      "AUD-11",
+      "AUD-14",
+      "AUD-15",
+      "AUD-16"
+    ],
+    "n_manual": 12
+  }
+}
